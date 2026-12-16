@@ -8,12 +8,6 @@
   "_comment": "Add your social links below. Leave the 'url' empty to hide the icon. Set 'showInContact' to true or false to control if it appears in the Contact section.",
   "socials": [
     {
-      "name": "GitHub",
-      "url": "https://github.com/vaishakh-nambiar01",
-      "icon": "mdi:github",
-      "showInContact": false
-    },
-    {
       "name": "LinkedIn",
       "url": "https://www.linkedin.com/in/vaishakh-nambiar-18a103168/",
       "icon": "mdi:linkedin",
