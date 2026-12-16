@@ -1,35 +1,107 @@
 {
   "categories": [
     {
-      "title": "Mobile Development",
+      "title": "Banking & Regulatory",
       "skills": [
-        { "name": "Flutter", "level": 3, "icon": "skill-icons:flutter-dark" },
-        { "name": "Dart", "level": 3, "icon": "skill-icons:dart-dark" },
-        { "name": "Kotlin", "level": 1, "icon": "skill-icons:kotlin-dark" }
+        {
+          "name": "Regulatory reporting",
+          "icon": "mdi:file-document-outline"
+        },
+        {
+          "name": "Liquidity (FR 2052a, LCR, NSFR)",
+          "icon": "mdi:bank"
+        },
+        {
+          "name": "Deposit insurance (FDIC 370)",
+          "icon": "mdi:shield-check"
+        },
+        {
+          "name": "GL reconciliation",
+          "icon": "mdi:scale-balance"
+        },
+        {
+          "name": "FR Y-9C data",
+          "icon": "mdi:file-document-outline"
+        }
       ]
     },
     {
-      "title": "Frontend",
+      "title": "Product & Delivery",
       "skills": [
-        { "name": "Astro", "level": 2, "icon": "skill-icons:astro" },
-        { "name": "HTML", "level": 2, "icon": "skill-icons:html" },
-        { "name": "CSS", "level": 2, "icon": "skill-icons:css" },
-        { "name": "Tailwind CSS", "level": 1, "icon": "skill-icons:tailwindcss-dark" }
+        {
+          "name": "Product ownership",
+          "icon": "mdi:clipboard-text-outline"
+        },
+        {
+          "name": "Roadmap & backlog",
+          "icon": "mdi:clipboard-text-outline"
+        },
+        {
+          "name": "Agile / Scrum",
+          "icon": "mdi:account-group"
+        },
+        {
+          "name": "UAT & sign-off",
+          "icon": "mdi:shield-check"
+        },
+        {
+          "name": "Jira & Confluence",
+          "icon": "mdi:clipboard-text-outline"
+        }
       ]
     },
     {
-      "title": "Backend",
+      "title": "Data",
       "skills": [
-        { "name": "FastAPI", "level": 2, "icon": "skill-icons:fastapi" },
-        { "name": "Python", "level": 2, "icon": "skill-icons:python-dark" },
-        { "name": "Firebase", "level": 3, "icon": "vscode-icons:file-type-firebase" }
+        {
+          "name": "SQL",
+          "icon": "mdi:database"
+        },
+        {
+          "name": "BigQuery",
+          "icon": "mdi:database"
+        },
+        {
+          "name": "Python",
+          "icon": "skill-icons:python-dark"
+        },
+        {
+          "name": "Data quality checks",
+          "icon": "mdi:shield-check"
+        },
+        {
+          "name": "Google Cloud (GCP)",
+          "icon": "mdi:cloud-outline"
+        },
+        {
+          "name": "AWS",
+          "icon": "mdi:cloud-outline"
+        }
       ]
     },
     {
-      "title": "Database",
+      "title": "AI & BI",
       "skills": [
-        { "name": "SQLite", "level": 3, "icon": "skill-icons:sqlite" },
-        { "name": "PostgreSQL", "level": 2, "icon": "skill-icons:postgresql-dark" }
+        {
+          "name": "GenAI & prompt engineering",
+          "icon": "mdi:robot-outline"
+        },
+        {
+          "name": "Custom GPTs",
+          "icon": "mdi:robot-outline"
+        },
+        {
+          "name": "Tableau",
+          "icon": "mdi:chart-bar"
+        },
+        {
+          "name": "Power BI",
+          "icon": "mdi:chart-bar"
+        },
+        {
+          "name": "ThoughtSpot",
+          "icon": "mdi:chart-bar"
+        }
       ]
     }
   ]
