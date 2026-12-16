@@ -1,18 +1,17 @@
 {
   "name": "Vaishakh Nambiar",
   "photoUrl": "vaish-img-blue.png",
-  "intro": "I build and scale high-performance financial products that combine seamless user experiences with modern data architecture. Leveraging enterprise experience at American Express and with Suncorp Australia, I specialize in transforming fragmented core-banking data into highly commercial digital products, cloud-native layers, and intelligent AI-driven automation.",
-  "introHtml": "I build and scale <span class='text-white font-bold'>high-performance financial products</span> that combine seamless user experiences with modern data architecture. Leveraging enterprise experience at American Express and with Suncorp Australia, I specialize in transforming fragmented core-banking data into <span class='text-white font-bold'>highly commercial digital products</span>, cloud-native layers, and <span class='text-white font-bold'>efficient, high-impact</span> AI-driven automation.",
+  "intro": "I'm a Product Owner at American Express in Bangalore, with 7+ years in banking data. I own the data behind regulatory and finance reporting, and I build GenAI tools that make data work faster. Open to roles in Dubai and the Netherlands.",
+  "introHtml": "I'm a <span class='text-white font-bold'>Product Owner at American Express</span> in Bangalore, with 7+ years in banking data. I own the data behind <span class='text-white font-bold'>regulatory and finance reporting</span>, and I build GenAI tools that make data work faster. Open to roles in Dubai and the Netherlands.",
   "webpageTitle": "Vaishakh Nambiar",
-  "resumeUrl": "Vaishakh_Nambiar_Resume.pdf",
-
+  "resumeUrl": "Vaishakh_Nambiar_Product_Owner_Resume.pdf",
   "_comment": "Add your social links below. Leave the 'url' empty to hide the icon. Set 'showInContact' to true or false to control if it appears in the Contact section.",
   "socials": [
     {
       "name": "GitHub",
       "url": "https://github.com/vaishakh-nambiar01",
       "icon": "mdi:github",
-      "showInContact": true
+      "showInContact": false
     },
     {
       "name": "LinkedIn",
@@ -36,12 +35,6 @@
       "name": "Email",
       "url": "mailto:vaishakh.nambiar01@gmail.com",
       "icon": "mdi:email",
-      "showInContact": true
-    },
-    {
-      "name": "Whatsapp",
-      "url": "https://wa.me/918660795249",
-      "icon": "mdi:whatsapp",
       "showInContact": true
     },
     {
